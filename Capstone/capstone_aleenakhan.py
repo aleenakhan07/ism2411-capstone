@@ -9,7 +9,7 @@ Business Questions:
   3. Do riskier borrowers (lower credit scores) pay enough extra interest to cover their higher default rate?
   4. What share of total money lent comes from loans above the 90th percentile, and are those big loans riskier than the rest?
 
-AI Disclosure: 
+AI Disclosure: I used Claude to understand concepts that I did not fully understand like percentiles (quantiles) and which chart type fits what type of data. Claude also helped me brainstorm and pace the important points to cover in my video. 
 """
 
 import pandas as pd
